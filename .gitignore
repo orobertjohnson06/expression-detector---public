@@ -1,0 +1,21 @@
+# Private photos and datasets
+expressions/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+expression_landmarks.csv
+
+# Nested repository
+Expression-Detector-pub/
+
+# Generated build files
+build/
+dist/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.env
